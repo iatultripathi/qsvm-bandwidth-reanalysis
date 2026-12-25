@@ -1,0 +1,6 @@
+model,width,c,correct,of,accuracy,confusion,published_correct,published_confusion
+QSVM Z,published (c = 1),1.0,108,114,0.9474,"[[38, 4], [2, 70]]",108,"[[38, 4], [2, 70]]"
+QSVM Z,median rule,0.3329,110,114,0.9649,"[[39, 3], [1, 71]]",,
+QSVM ZZ,published (c = 1),1.0,99,114,0.8684,"[[32, 10], [5, 67]]",98,"[[31, 11], [5, 67]]"
+QSVM ZZ,median rule,0.0426,110,114,0.9649,"[[39, 3], [1, 71]]",,
+SVM RBF,default,,110,114,0.9649,"[[39, 3], [1, 71]]",,
