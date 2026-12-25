@@ -1,0 +1,8 @@
+# dataset files are fetched by code/get_data.py, not redistributed
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+*.log
