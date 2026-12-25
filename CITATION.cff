@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Do published quantum SVM comparisons survive bandwidth tuning? A claim-level re-evaluation: code and results"
+type: software
+license: MIT
+repository-code: "https://github.com/iatultripathi/qsvm-bandwidth-reanalysis"
+date-released: 2026-12-25
+authors:
+  - family-names: Tripathi
+    given-names: Atul
+    affiliation: "Maulana Azad National Institute of Technology, Bhopal, India"
+  - family-names: Rasool
+    given-names: Akhtar
+    affiliation: "Maulana Azad National Institute of Technology, Bhopal, India"
+  - family-names: Khare
+    given-names: Nilay
+    affiliation: "Maulana Azad National Institute of Technology, Bhopal, India"
